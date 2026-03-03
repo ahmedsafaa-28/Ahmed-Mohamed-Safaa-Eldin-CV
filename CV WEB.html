@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed SAFAA CV</title>
+  <style>
+    /* ======= CSS ======= */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #0078d4;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    /* Header Buttons */
+    .header-buttons {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .header-buttons button {
+      padding: 12px 25px;
+      font-size: 1rem;
+      border-radius: 25px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    .cv-btn {
+      background-color: #0078d4;
+      color: #fff;
+    }
+
+    .cv-btn:hover {
+      background-color: #005fa3;
+      transform: scale(1.05);
+    }
+
+    .portfolio-btn {
+      background-color: #28a745;
+      color: #fff;
+    }
+
+    .portfolio-btn:hover {
+      background-color: #1e7e34;
+      transform: scale(1.05);
+    }
+
+    /* Sections */
+    section {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    section:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      color: #0078d4;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #0078d4;
+      padding-bottom: 5px;
+    }
+
+    .item {
+      margin-bottom: 15px;
+      cursor: pointer;
+      padding: 10px;
+      border-radius: 8px;
+      transition: background-color 0.2s;
+    }
+
+    .item:hover {
+      background-color: #e6f2ff;
+    }
+
+    .skills ul, .contact ul {
+      list-style: none;
+    }
+
+    .skills li, .contact li {
+      padding: 5px 0;
+    }
+
+    a {
+      color: #0078d4;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #777;
+    }
+
+    /* Print button */
+    .print-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 12px 25px;
+      background-color: #0078d4;
+      color: #fff;
+      border: none;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.2s, transform 0.2s;
+    }
+
+    .print-btn:hover {
+      background-color: #005fa3;
+      transform: scale(1.05);
+    }
+
+    /* Hide buttons during print */
+    @media print {
+      .print-btn,
+      .header-buttons {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ======= Header ======= -->
+  <header>
+    <h1>AHMED MOHAMED SAFAA ELDIN SAYED</h1>
+    <p>GIS Specialist | WEB GIS Developer</p>
+
+    <!-- ======= Buttons ======= -->
+    <div class="header-buttons">
+      <button class="cv-btn" onclick="printCV()"> 📄 Print CV</button>
+      <button class="portfolio-btn" onclick="openPortfolio()">🌐 Portfolio</button>
+    </div>
+  </header>
+
+  <!-- ======= Contact ======= -->
+  <section class="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li>Email: <a href="mailto:ahmed.281610@gmail.com">ahmed.281610@gmail.com</a></li>
+      <li>Phone: +20 1146119163 - +966 591330341</li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/ahmed-safaa-eldin-823319271/">AHMED SAFAA</a></li>
+      <li>GitHub: <a href="#">github.com/hadeil</a></li>
+    </ul>
+  </section>
+
+  <!-- ======= Education ======= -->
+  <section class="education">
+    <h2>Education</h2>
+    <div class="item">
+      <h3>Bachelor in IT</h3>
+      <p>University Arts "GIS Survey RS" <br> 2018 - 2022</p>
+    </div>
+  </section>
+
+  <!-- ======= Work Experience ======= -->
+  <section class="experience">
+    <h2>Work Experience</h2>
+    <div class="item">
+      <h3>GIS Specialist at <a href="https://www.alqemam.com/" style="color: RED;">Alqemam</a></h3>
+      <p>⚲ KSA</p>
+      <p>May 2025 - Present</p>
+      <p>Worked on GIS data integration and web maps using ArcGIS API for JavaScript.</p>
+    </div>
+    <div class="item">
+      <h3>GIS Specialist "QC" at <span style="color: RED;">Edge Pro</span></h3>
+      <p>⚲ EGYPT</p>
+      <p>Jan 2022 - May 2023</p>
+      <p>Provided IT support and maintained internal systems.</p>
+    </div>
+  </section>
+
+  <!-- ======= Skills ======= -->
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>ArcGIS (Desktop - Pro), HTML, CSS</li>
+      <li>ArcGIS API for JavaScript</li>
+      <li>GIS Concepts (Layers, MapView, FeatureLayer)</li>
+      <li>REST APIs, JSON, Fetch, Async/Await</li>
+    </ul>
+  </section>
+
+  <!-- ======= Projects ======= -->
+  <section class="projects">
+    <h2>Projects</h2>
+    <div class="item">
+      <h3>Interactive Web Map</h3>
+      <p>Created a web map with layers, popups, and filters using ArcGIS JS API.</p>
+    </div>
+    <div class="item">
+      <h3>GIS Data Dashboard</h3>
+      <p>Developed a dashboard showing spatial data analysis with charts and maps.</p>
+    </div>
+  </section>
+
+  <!-- ======= Footer ======= -->
+  <footer>
+    <p>&copy; 2026 Ahmed Safaa</p>
+  </footer>
+
+  <!-- ======= JavaScript ======= -->
+  <script>
+    // Projects click alert
+    const projects = document.querySelectorAll('.projects .item');
+    projects.forEach(project => {
+      project.addEventListener('click', () => {
+        alert(`You clicked on project: ${project.querySelector('h3').innerText}`);
+      });
+    });
+
+    // Print CV
+    function printCV() {
+      window.print();
+    }
+
+    // Open Portfolio
+    function openPortfolio() {
+      window.open('https://github.com/hadeil', '_blank'); // ضع رابط البورتفوليو الحقيقي هنا
+    }
+  </script>
+</body>
+</html>
